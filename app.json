@@ -1,0 +1,115 @@
+{
+  "expo": {
+    "name": "port53",
+    "slug": "port53",
+    "owner": "iret33",
+    "version": "1.1.0",
+    "scheme": "port53",
+    "platforms": [
+      "ios",
+      "web"
+    ],
+    "orientation": "default",
+    "userInterfaceStyle": "automatic",
+    "icon": "./assets/icon.png",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "app.port53.mobile",
+      "appleTeamId": "8Q42HH66QU",
+      "buildNumber": "4",
+      "infoPlist": {
+        "NSLocalNetworkUsageDescription": "Find the devices on your Wi-Fi, tell you what they are, and ping, check or wake the ones you choose. The list stays on your device.",
+        "NSBonjourServices": [
+          "_airplay._tcp",
+          "_raop._tcp",
+          "_companion-link._tcp",
+          "_googlecast._tcp",
+          "_androidtvremote2._tcp",
+          "_amzn-wplay._tcp",
+          "_spotify-connect._tcp",
+          "_sonos._tcp",
+          "_hap._tcp",
+          "_matter._tcp",
+          "_hue._tcp",
+          "_esphomelib._tcp",
+          "_shelly._tcp",
+          "_home-assistant._tcp",
+          "_mqtt._tcp",
+          "_ipp._tcp",
+          "_ipps._tcp",
+          "_pdl-datastream._tcp",
+          "_scanner._tcp",
+          "_uscan._tcp",
+          "_smb._tcp",
+          "_afpovertcp._tcp",
+          "_ssh._tcp",
+          "_sftp-ssh._tcp",
+          "_rfb._tcp",
+          "_workstation._tcp",
+          "_http._tcp",
+          "_https._tcp",
+          "_rtsp._tcp",
+          "_axis-video._tcp",
+          "_nvstream._tcp",
+          "_plexmediasvr._tcp"
+        ],
+        "ITSAppUsesNonExemptEncryption": false
+      },
+      "privacyManifests": {
+        "NSPrivacyTracking": false,
+        "NSPrivacyCollectedDataTypes": [
+          {
+            "NSPrivacyCollectedDataType": "NSPrivacyCollectedDataTypeCoarseLocation",
+            "NSPrivacyCollectedDataTypeLinked": true,
+            "NSPrivacyCollectedDataTypeTracking": false,
+            "NSPrivacyCollectedDataTypePurposes": [
+              "NSPrivacyCollectedDataTypePurposeAppFunctionality",
+              "NSPrivacyCollectedDataTypePurposeOther"
+            ]
+          },
+          {
+            "NSPrivacyCollectedDataType": "NSPrivacyCollectedDataTypeOtherDiagnosticData",
+            "NSPrivacyCollectedDataTypeLinked": true,
+            "NSPrivacyCollectedDataTypeTracking": false,
+            "NSPrivacyCollectedDataTypePurposes": [
+              "NSPrivacyCollectedDataTypePurposeAppFunctionality",
+              "NSPrivacyCollectedDataTypePurposeOther"
+            ]
+          }
+        ],
+        "NSPrivacyAccessedAPITypes": [
+          {
+            "NSPrivacyAccessedAPIType": "NSPrivacyAccessedAPICategoryUserDefaults",
+            "NSPrivacyAccessedAPITypeReasons": [
+              "CA92.1"
+            ]
+          }
+        ]
+      }
+    },
+    "plugins": [
+      "./plugins/withStripPhaseOrder",
+      [
+        "./plugins/withCapabilities",
+        {
+          "dnsSettings": false,
+          "topology": false
+        }
+      ],
+      "expo-sqlite",
+      [
+        "expo-dev-client",
+        {
+          "launchMode": "most-recent"
+        }
+      ],
+      "expo-sharing",
+      "expo-font"
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "6d84501f-b3f7-45c8-ba2e-6889afd2e8e1"
+      }
+    }
+  }
+}
